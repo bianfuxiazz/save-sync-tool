@@ -1,0 +1,15 @@
+# GTA6 存档同步工具 - 配置
+# 把本文件复制为 config.json 后修改。config.json 不会提交到 git。
+
+{
+  "ps5": {
+    "host": "192.168.2.100",
+    "http_port": 8082,
+    "ftp_port": 2121
+  },
+  "larp": {
+    "saves_dir": "E:/Game/GTA6/data/7952987A/saves/0009000000000001/00000000-0000-0000-0000-00007952987a"
+  },
+  "backup_dir": "./backups",
+  "title_id": "PPSA38500"
+}

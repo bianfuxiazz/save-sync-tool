@@ -1,0 +1,21 @@
+# 忽略本地配置与个人数据
+config.json
+backups/
+*.asav
+*.SARC
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 编辑器与系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log
